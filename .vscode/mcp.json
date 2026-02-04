@@ -1,0 +1,10 @@
+{
+    "servers": {
+        "test-server":{
+            "type": "stdio",
+            "command": "C:/Users/Hamed/Desktop/Doc-Search-Engine-MCP/.venv/Scripts/python.exe",
+            "args": ["C:/Users/Hamed/Desktop/Doc-Search-Engine-MCP/main.py"],
+        }
+    },
+    "inputs": []
+}
